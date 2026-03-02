@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Business/Business.csproj" />
+  <Project Path="ConsoleUI/ConsoleUI.csproj" />
+  <Project Path="DataAccsess/DataAccess.csproj" />
+  <Project Path="Entities/Entities.csproj" />
+</Solution>
